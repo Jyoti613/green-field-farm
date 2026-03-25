@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Green Fields Farm</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 50px auto;
+            max-width: 1200px;
+        }
+        .gallery-grid img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Green Fields Farm</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Gallery</h2>
+    </section>
+
+    <section class="gallery-grid">
+        <img src="farmfield.jpg" alt="Farm Fields">
+        <img src="vegetable.jpg" alt="Vegetables">
+        <img src="greenhouse.jpg" alt="Greenhouse">
+        <img src="farmanimal.jpg" alt="Farm Animals">
+    </section>
+
+    <footer>
+        <p>Visit us in Glasgow</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23107.302001257957!2d-4.262!3d55.864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4888466c5a5bbf6d%3A0x7f3f3aa0dbfb2a20!2sGlasgow%2C%20UK!5e0!3m2!1sen!2sin!4v1698912747115!5m2!1sen!2sin" allowfullscreen></iframe>
+    </footer>
+</body>
+</html>
